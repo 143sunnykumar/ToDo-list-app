@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+/* background gradient */
+body{
+    background: linear-gradient(135deg, #153677, #4e085f);
+    min-height: 100vh;
+}
+/* main container */
+.container{
+    background: #fff;
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+/* input section */
+.input-container{
+    text-align: center;
+}
+/* input box */
+.input-container input{
+    border: none;
+    outline: none;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    font-size: 16px;
+}
+/* text input */
+.input-container input[type="text"]{
+    width: 65%;
+    border: 1px solid #ccc;
+}
+/* add button */
+.input-container input[type="button"]{
+    background: #019f55;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 12px 20px;
+}
+.input-container input[type="button"]:hover{
+    background: #017a43;
+}
+/* list */
+ul{
+    margin-top: 20px;
+}
+/* list item */
+ul li{
+    list-style: none;
+    background: #f9f9f9;
+    padding: 10px 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    transition: 0.3s;
+}
+ul li:hover{
+    background: #e6e6e6;
+}
+/* checkbox */
+.checkBox{
+    margin-right: 10px;
+    transform: scale(1.2);
+    cursor: pointer;
+}
+/* numbering */
+.number{
+    font-weight: bold;
+    margin-right: 10px;
+}
+/* text */
+ul li p{
+    flex: 1;
+}
+/* delete button */
+.deleteBtn{
+    border: none;
+    background: none;
+    color: #ff3b3b;
+    font-weight: 600;
+    cursor: pointer;
+}
+/* completed task */
+.checkBox:checked + .number + p{
+    text-decoration: line-through;
+    color: #888;
+}
